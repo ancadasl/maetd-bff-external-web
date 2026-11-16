@@ -82,7 +82,7 @@ pipeline {
     }
     post {
         always {
-            publishHTML([allowMissing: true, alwaysLinkToLastBuild: true, keepAll: true, reportDir: '', reportFiles: 'clair-report/index.html', reportName: 'Clair', reportTitles: 'Clair Report'])
+            publishHTML([allowMissing: true, alwaysLinkToLastBuild: true, keepAll: false, reportDir: '', reportFiles: 'clair-report/index.html', reportName: 'Clair', reportTitles: 'Clair Report'])
         }
         success {
             echo 'Everything is OK'
